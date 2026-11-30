@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.0] - 2026-11-30
+
+### Changed
+
+- Bumped to game version 1.0.31
+
 ## [1.7.0] - 2026-11-03
 
 ### Changed
@@ -58,6 +64,9 @@
 Initial release.
 
 
+[1.5.0]: https://github.com/blbrdv/Aegir/releases/tag/v1.7.0
+[1.5.0]: https://github.com/blbrdv/Aegir/releases/tag/v1.7.0
+[1.5.0]: https://github.com/blbrdv/Aegir/releases/tag/v1.6.0
 [1.5.0]: https://github.com/blbrdv/Aegir/releases/tag/v1.5.0
 [1.4.0]: https://github.com/blbrdv/Aegir/releases/tag/v1.4.0
 [1.3.0]: https://github.com/blbrdv/Aegir/releases/tag/v1.3.0
