@@ -1,10 +1,10 @@
 # Changelog
 
-## [1.8.0] - 2026-11-30
+## [1.8.0] - 2026-12-03
 
 ### Changed
 
-- Bumped to game version 1.0.31
+- Bumped to game version 1.0.32
 
 ## [1.7.0] - 2026-11-03
 
